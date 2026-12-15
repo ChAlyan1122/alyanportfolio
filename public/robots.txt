@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhammad-alyan-it-portfolio.gildedjade32.chatgpt.site/sitemap.xml
